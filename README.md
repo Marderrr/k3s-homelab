@@ -42,6 +42,10 @@ sudo rm cilium-linux-${CLI_ARCH}.tar.gz{,.sha256sum}
 ```
 sudo curl -sfL https://get.k3s.io | sh -
 ```
+### Auto-Completion updaten
+```
+source ~/.bashrc
+```
 ### Install Cilium
 ```
 sudo cilium install --version 1.19.0
@@ -66,4 +70,8 @@ The following things have to be done on the other k3s Nodes.
 ### Install k3s
 ```
 sudo curl -sfL https://get.k3s.io | sh -
+```
+### Auto-Completion updaten
+```
+source ~/.bashrc
 ```
