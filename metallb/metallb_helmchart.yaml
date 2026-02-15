@@ -1,0 +1,17 @@
+apiVersion: helm.cattle.io/v1
+kind: HelmChart
+metadata:
+  annotations:
+    helmcharts.cattle.io/managed-by: helm-controller
+  finalizers:
+  - wrangler.cattle.io/on-helm-chart-remove
+  generation: 1
+  name: metallb
+  namespace: kube-system
+spec:
+  version: v0.15.3
+  chart: metallb
+  repo: https://metallb.github.io/metallb
+  failurePolicy: abort
+  targetNamespace: metallb-system
+  createNamespace: true
