@@ -1,0 +1,14 @@
+write-kubeconfig-mode: "0644"
+tls-san:
+  - "192.168.178.234"
+  - "kepler-api.marder.local"
+
+flannel-backend: none
+disable:
+  - "servicelb"
+  - "metrics-server"
+  - "local-storage"
+disable-kube-proxy: true
+disable-network-policy: true
+
+cluster-init: true
